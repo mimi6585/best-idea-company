@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بوت الرحبة ستور - مساعدك الذكي للتسوق</title>
+    <link rel="stylesheet" href="chatbot-style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="chat-container">
+        <!-- Header -->
+        <div class="chat-header">
+            <div class="header-content">
+                <div class="store-logo">
+                    <div class="logo-icon">🛍️</div>
+                    <div class="store-info">
+                        <h1>الرحبة ستور</h1>
+                        <p class="status">
+                            <span class="status-dot"></span>
+                            متصل الآن
+                        </p>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button class="btn-icon" id="refreshBtn" title="بدء محادثة جديدة">
+                        🔄
+                    </button>
+                    <button class="btn-icon" id="infoBtn" title="معلومات المتجر">
+                        ℹ️
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chat Messages Area -->
+        <div class="chat-messages" id="chatMessages">
+            <!-- Messages will be added here dynamically -->
+        </div>
+
+        <!-- Quick Replies -->
+        <div class="quick-replies" id="quickReplies">
+            <!-- Quick reply buttons will be added here -->
+        </div>
+
+        <!-- Typing Indicator -->
+        <div class="typing-indicator" id="typingIndicator" style="display: none;">
+            <div class="typing-dot"></div>
+            <div class="typing-dot"></div>
+            <div class="typing-dot"></div>
+            <span>البوت يكتب...</span>
+        </div>
+
+        <!-- Input Area -->
+        <div class="chat-input-container">
+            <div class="chat-input-wrapper">
+                <button class="btn-send" id="sendBtn" title="إرسال">
+                    ➤
+                </button>
+                <input 
+                    type="text" 
+                    class="chat-input" 
+                    id="chatInput" 
+                    placeholder="اكتب استفسارك هنا... 💬"
+                    autocomplete="off"
+                >
+                <button class="btn-emoji" id="emojiBtn" title="الفئات">
+                    📂
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Info Modal -->
+    <div class="modal" id="infoModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>معلومات المتجر</h2>
+                <button class="modal-close" id="closeModal">✕</button>
+            </div>
+            <div class="modal-body">
+                <div class="info-section">
+                    <h3>🏪 الرحبة ستور</h3>
+                    <p>متجر إلكتروني رائد في الجزائر، نقدم أفضل المنتجات بأسعار تنافسية</p>
+                </div>
+                <div class="info-section">
+                    <h3>📞 التواصل</h3>
+                    <p><strong>الهاتف:</strong> 04 05 18 76 06</p>
+                    <p><strong>البريد:</strong> alrahbastore@gmail.com</p>
+                </div>
+                <div class="info-section">
+                    <h3>🚚 التوصيل</h3>
+                    <p>توصيل سريع خلال 24-48 ساعة لجميع أنحاء الجزائر (58 ولاية)</p>
+                </div>
+                <div class="info-section">
+                    <h3>✨ مميزاتنا</h3>
+                    <ul>
+                        <li>✅ ضمان الجودة - منتجات أصلية 100%</li>
+                        <li>✅ إرجاع سهل في حالة عدم المطابقة</li>
+                        <li>✅ دعم فني متاح 24/7</li>
+                        <li>✅ الدفع عند الاستلام أو إلكترونياً</li>
+                    </ul>
+                </div>
+                <a href="https://alrahbastore.netlify.app/" target="_blank" class="btn-visit-store">
+                    زيارة الموقع 🌐
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Categories Modal -->
+    <div class="modal" id="categoriesModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>تصفح حسب الفئة</h2>
+                <button class="modal-close" id="closeCategoriesModal">✕</button>
+            </div>
+            <div class="modal-body">
+                <div class="categories-grid" id="categoriesGrid">
+                    <!-- Categories will be added here dynamically -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="chatbot-logic.js"></script>
+</body>
+</html>

@@ -1,0 +1,262 @@
+{
+  "store_info": {
+    "name": "الرحبة ستور",
+    "website": "https://alrahbastore.netlify.app/",
+    "phone": "04 05 18 76 06",
+    "email": "alrahbastore@gmail.com",
+    "delivery_time": "24-48 ساعة",
+    "coverage": "جميع أنحاء الجزائر (58 ولاية)",
+    "payment_methods": ["الدفع عند الاستلام", "الدفع الإلكتروني"],
+    "features": [
+      "توصيل سريع خلال 24-48 ساعة",
+      "ضمان الجودة - جميع المنتجات أصلية",
+      "إرجاع سهل في حالة عدم المطابقة",
+      "دعم فني متاح 24/7"
+    ]
+  },
+  "categories": [
+    {
+      "id": "electronics",
+      "name": "الأجهزة الكهربائية",
+      "icon": "⚡",
+      "keywords": ["أجهزة", "كهربائية", "إلكترونيات", "جهاز"]
+    },
+    {
+      "id": "cosmetics",
+      "name": "كوسميتيك",
+      "icon": "💄",
+      "keywords": ["تجميل", "مكياج", "عطور", "كوسميتيك", "مستحضرات"]
+    },
+    {
+      "id": "kitchen",
+      "name": "أدوات المطبخ",
+      "icon": "🍳",
+      "keywords": ["مطبخ", "طبخ", "أدوات", "طهي"]
+    },
+    {
+      "id": "fashion",
+      "name": "ملابس وإكسسوارات",
+      "icon": "👕",
+      "keywords": ["ملابس", "إكسسوارات", "حقائب", "تيشرت", "أزياء"]
+    },
+    {
+      "id": "furniture",
+      "name": "أثاث منزلي",
+      "icon": "🛋️",
+      "keywords": ["أثاث", "منزلي", "ديكور", "فرش"]
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_001",
+      "name": "خلاط ARCODYM",
+      "model": "BL-600N",
+      "category": "kitchen",
+      "power": "600W",
+      "original_price": 4900,
+      "current_price": 3750,
+      "discount": 24,
+      "currency": "دج",
+      "description": "خلاط قوي بقوة 600 واط، مثالي لتحضير العصائر والمشروبات الصحية. سهل الاستخدام والتنظيف.",
+      "features": [
+        "قوة 600 واط",
+        "شفرات من الستانلس ستيل",
+        "سهل التنظيف",
+        "ضمان سنة واحدة"
+      ],
+      "keywords": ["خلاط", "عصير", "مشروبات", "خلط", "arcodym"],
+      "url": "https://alrahbastore.netlify.app/products/blender-arcodym",
+      "in_stock": true,
+      "rating": 4.5,
+      "special_offer": true
+    },
+    {
+      "id": "prod_002",
+      "name": "جهاز قاتل البعوض",
+      "model": "MK-2023",
+      "category": "electronics",
+      "original_price": 3500,
+      "current_price": 2500,
+      "discount": 27,
+      "currency": "دج",
+      "description": "جهاز فعال للقضاء على البعوض والحشرات الطائرة. آمن للاستخدام المنزلي وصديق للبيئة.",
+      "features": [
+        "تقنية الأشعة فوق البنفسجية",
+        "آمن للأطفال والحيوانات الأليفة",
+        "استهلاك منخفض للطاقة",
+        "سهل التنظيف"
+      ],
+      "keywords": ["بعوض", "حشرات", "قاتل", "طارد", "حماية"],
+      "url": "https://alrahbastore.netlify.app/products/mosquito-killer",
+      "in_stock": true,
+      "rating": 4.3,
+      "special_offer": true
+    },
+    {
+      "id": "prod_003",
+      "name": "قلاية هوائية MIDEO",
+      "model": "AF-1500N",
+      "category": "kitchen",
+      "power": "1500W",
+      "original_price": 17200,
+      "current_price": 12800,
+      "discount": 26,
+      "currency": "دج",
+      "description": "قلاية هوائية بتقنية حديثة للطهي الصحي بدون زيت. سعة كبيرة مناسبة للعائلات.",
+      "features": [
+        "قوة 1500 واط",
+        "طهي صحي بدون زيت",
+        "سعة 5 لتر",
+        "شاشة رقمية",
+        "8 برامج طهي مسبقة",
+        "ضمان سنتين"
+      ],
+      "keywords": ["قلاية", "هوائية", "طهي", "صحي", "بدون زيت", "mideo"],
+      "url": "https://alrahbastore.netlify.app/products/air-fryer-mideo",
+      "in_stock": true,
+      "rating": 4.8,
+      "special_offer": true
+    },
+    {
+      "id": "prod_004",
+      "name": "ميكروويف MIDEO",
+      "model": "MW-1050B",
+      "category": "kitchen",
+      "power": "1050W",
+      "original_price": 19900,
+      "current_price": 17500,
+      "discount": 12,
+      "currency": "دج",
+      "description": "ميكروويف عصري بتصميم أنيق وقوة 1050 واط. مثالي لتسخين وطهي الطعام بسرعة.",
+      "features": [
+        "قوة 1050 واط",
+        "سعة 25 لتر",
+        "شاشة رقمية",
+        "6 مستويات طاقة",
+        "وظيفة الشواء",
+        "تصميم عصري"
+      ],
+      "keywords": ["ميكروويف", "تسخين", "طهي", "سريع", "mideo"],
+      "url": "https://alrahbastore.netlify.app/products/microwave-mideo",
+      "in_stock": true,
+      "rating": 4.6,
+      "special_offer": false
+    },
+    {
+      "id": "prod_005",
+      "name": "حقيبة ظهر ZOOM VINTAGE",
+      "model": "ZV-2023",
+      "category": "fashion",
+      "original_price": 5750,
+      "current_price": 3450,
+      "discount": 40,
+      "currency": "دج",
+      "description": "حقيبة ظهر عصرية بتصميم فينتاج أنيق. مثالية للدراسة والعمل والسفر.",
+      "features": [
+        "تصميم عصري فينتاج",
+        "مصنوعة من مواد عالية الجودة",
+        "متعددة الجيوب",
+        "مريحة للظهر",
+        "مقاومة للماء"
+      ],
+      "keywords": ["حقيبة", "ظهر", "شنطة", "مدرسة", "سفر", "zoom", "vintage"],
+      "url": "https://alrahbastore.netlify.app/products/backpack-zoom-vintage",
+      "in_stock": true,
+      "rating": 4.4,
+      "special_offer": false
+    },
+    {
+      "id": "prod_006",
+      "name": "تيشرت ORON OVERSIZE",
+      "model": "OR-OS-XL",
+      "category": "fashion",
+      "original_price": 4800,
+      "current_price": 3200,
+      "discount": 33,
+      "currency": "دج",
+      "description": "تيشرت أوفرسايز بتصميم عصري ومريح. مصنوع من قطن عالي الجودة.",
+      "features": [
+        "تصميم أوفرسايز عصري",
+        "قطن 100%",
+        "مريح للارتداء اليومي",
+        "ألوان متعددة",
+        "مقاسات متنوعة"
+      ],
+      "keywords": ["تيشرت", "قميص", "ملابس", "أوفرسايز", "oversize", "oron"],
+      "url": "https://alrahbastore.netlify.app/products/tshirt-oron-oversize",
+      "in_stock": true,
+      "rating": 4.2,
+      "special_offer": false
+    },
+    {
+      "id": "prod_007",
+      "name": "غلاية كهربائية",
+      "model": "EK-1800",
+      "category": "kitchen",
+      "power": "1800W",
+      "original_price": 3200,
+      "current_price": 2400,
+      "discount": 25,
+      "currency": "دج",
+      "description": "غلاية كهربائية سريعة وآمنة. مثالية لتحضير الشاي والقهوة.",
+      "features": [
+        "قوة 1800 واط",
+        "سعة 1.7 لتر",
+        "إيقاف تلقائي",
+        "مصنوعة من الستانلس ستيل",
+        "غليان سريع"
+      ],
+      "keywords": ["غلاية", "كهربائية", "شاي", "قهوة", "ماء"],
+      "url": "https://alrahbastore.netlify.app/products/electric-kettle",
+      "in_stock": true,
+      "rating": 4.5,
+      "special_offer": false
+    },
+    {
+      "id": "prod_008",
+      "name": "مكواة بخار",
+      "model": "SI-2500",
+      "category": "electronics",
+      "power": "2500W",
+      "original_price": 6500,
+      "current_price": 4800,
+      "discount": 26,
+      "currency": "دج",
+      "description": "مكواة بخار قوية لكي الملابس بسهولة وفعالية. تزيل التجاعيد بسرعة.",
+      "features": [
+        "قوة 2500 واط",
+        "بخار قوي",
+        "قاعدة سيراميك",
+        "خزان ماء كبير",
+        "وظيفة التنظيف الذاتي"
+      ],
+      "keywords": ["مكواة", "بخار", "كي", "ملابس", "تجاعيد"],
+      "url": "https://alrahbastore.netlify.app/products/steam-iron",
+      "in_stock": true,
+      "rating": 4.4,
+      "special_offer": false
+    }
+  ],
+  "faq": [
+    {
+      "question": "كم مدة التوصيل؟",
+      "answer": "نوفر خدمة توصيل سريعة خلال 24-48 ساعة لجميع أنحاء الجزائر (58 ولاية)."
+    },
+    {
+      "question": "ما هي طرق الدفع المتاحة؟",
+      "answer": "يمكنك الدفع عند الاستلام أو عبر الدفع الإلكتروني حسب تفضيلك."
+    },
+    {
+      "question": "هل يمكن إرجاع المنتج؟",
+      "answer": "نعم، يمكنك إرجاع المنتج في حالة عدم مطابقة الوصف. نحن نضمن رضاك التام."
+    },
+    {
+      "question": "هل المنتجات أصلية؟",
+      "answer": "بالتأكيد! جميع منتجاتنا أصلية 100% ومضمونة الجودة."
+    },
+    {
+      "question": "كيف أتواصل مع خدمة العملاء؟",
+      "answer": "يمكنك التواصل معنا عبر الهاتف: 04 05 18 76 06 أو البريد الإلكتروني: alrahbastore@gmail.com. فريقنا متاح 24/7."
+    }
+  ]
+}
